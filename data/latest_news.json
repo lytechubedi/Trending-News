@@ -1,6 +1,14 @@
 {
-    "last_updated": "21/12/2026 à 23:51",
+    "last_updated": "22/12/2026 à 04:29",
     "articles": [
+        {
+            "title": "Bajaj Finance Invests $1 Mn In Vaani AI To Develop Speech Technology",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ0hDRFVfYTd3VFlDVlgwX1NTdnRMZnlGS1FQUm00WGNmYnEtZExPamdTNXR6aTc1U1hUZnRxcDJPdWhXcmRLb0ROa0JlampwUk1NSWJvVkRGbGtGYlUtelI4a09HTU56a1lKZ0lSdGhuWG04Z2NLd05wMi1MdnI3UTkwV2N4RUFxQnlNWkNrY1dIR19YY3hMMVhTaG9kbHQ3eXNZV3pmUnZsZHd5X0t2MV9wd2F2d2pNeGVjbTZxVmg?oc=5",
+            "source": "TradingView",
+            "date": "21/12 à 18:18",
+            "date_iso": "2026-12-21T18:18:03",
+            "summary": "Bajaj Finance Invests $1 Mn In Vaani AI To Develop Speech Technology&nbsp;&nbsp;TradingView"
+        },
         {
             "title": "400 milliards d'euros vers les Etats-Unis : « L'Europe finance déjà la tech. Celle des autres »",
             "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa1VoWkJSQnNUTVQ5ejFOX2YwN0tTRzRHY0RRaklOdEFhb1hWYm5Mbnp2VG15d3k0cTI5QjU3dWxjYVRlQ21HcWZndkJvRzBHQmdLS1BFX0hIWTd4cE11d09QUEVmOWZNUnkzaXZkNWJuMUdUdUtkQzZJLV81T0pOZllDRFhOWDkzaTdBZVJwUTRERksxaGtEaHBZbVFfZjRJTFNSWW50VUF2Z193Vms3cXN0OVJJam5DYUdXaURSbXNuNXJLaVpKcGNQeF9nOG1PRzlDUQ?oc=5",
@@ -74,14 +82,6 @@
             "summary": "Hicham Balaoui : Les nouvelles technologies font émerger de nouvelles formes de criminalité financière&nbsp;&nbsp;Le7tv"
         },
         {
-            "title": "La tech s'appuie sur l'AI. La finance protège les marges.",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9odzRMc3NZLWdYVTBzVWpDZm90S0NXQzZSYk9za1dtUFhJbUpKWXRTVkNBLUx1WWF3VHczaEIzTXdvLTVyRndQZzV2b25CbENWbEM0OS1CNER5U09DbHlQZlhYWlFpZUxFT3VvVVRsLUJTdW96cE82UDN3Q3FCQQ?oc=5",
-            "source": "Databricks",
-            "date": "17/07 à 07:00",
-            "date_iso": "2026-07-17T07:00:00",
-            "summary": "La tech s'appuie sur l'AI. La finance protège les marges.&nbsp;&nbsp;Databricks"
-        },
-        {
             "title": "Innover avec notre écosystème",
             "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wa2F1VkpyRWdwZ0doLWFWS0U1S0FlbFNjRDgxajNtTV9FamlKek5DbnAxNjM0Z3JPSmxRZUJXaWxjcFpzS0xXU0dtNTJUQV9IM0ZqUnByR0JieDJNcDF5YmwwNE9CMmJLVUtMWG9NVlJXbng4RjUxS25B?oc=5",
             "source": "Groupe BNP Paribas",
@@ -90,20 +90,28 @@
             "summary": "Innover avec notre écosystème&nbsp;&nbsp;Groupe BNP Paribas"
         },
         {
-            "title": "Microchip Technology Incorporated",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNck5Sb2E5RDdReWRETzJwQmV6UTdRVU9nOFZBQURFQnVZLThtem1xRFV1d3BDR3VPUUE0bVc1akc2cnY2SFdqcUhlRkd4RDdwZ0xsSi11YTViMUZEeTVLUjdaYTlQRU11emZ3OVI2emtreW0yU21XYXRKOVp1M0lsZURVa1BoOGtyLWtRbmlaaU8wY2Z5T1Y2c3ctNEZaWFNvd2xpeHVyWURXUzBEenp0a0FPblRNMjh1UzRCYUhFa0lwNTA?oc=5",
-            "source": "Bourse Direct",
-            "date": "23/06 à 10:39",
-            "date_iso": "2026-06-23T10:39:06",
-            "summary": "Microchip Technology Incorporated&nbsp;&nbsp;Bourse Direct"
+            "title": "Le renforcement d’une base industrielle de technologie de défense européenne : l’angle mort des structures de financement",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeGVoMHg3cGR0cm5zb1o5ZHZQejVvNTBHclBpelNtWWkxZ0wyTnJnMFdPRXRxU3ZLMFRmVUNHb0dTSlA1WGtmbk9nUGJCSkZYZ1hMS1ZvWEZEY2cwNl9Kb0RXOFBqdzZyVzFOQ0trc0NXUTMxa1F2Tm9TbHJvd3VWOFJ1LTR1aWJPQXR1Smd2R3NPU0NUTmdNWVFaN1Y4N2h1OGZQeDNFdFFmejN2cEw5b29YZ2pYWkY0WmR2V3psbmt3b2pGdWU5X1lLX1Y2T2NwZ1JMYzBlODI1a1dRdlpPU3RJaTdWTjQ?oc=5",
+            "source": "The Conversation",
+            "date": "28/11 à 08:00",
+            "date_iso": "2026-11-28T08:00:00",
+            "summary": "Le renforcement d’une base industrielle de technologie de défense européenne : l’angle mort des structures de financement&nbsp;&nbsp;The Conversation"
         },
         {
-            "title": "D’où viendra la prochaine crise ? [Épisode 4] L’intelligence artificielle et les nouvelles technologies",
-            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT1JrNkRQVHZIbzU4Si1xV3hNU1lDNk9xWF9iWERRT0hsNHJiczRvSzFZMnVVejBSZjV0NEFtZXRfU2VYSjFBUlpaVTN3V01UbVhBTjdzYkJGVFVwdWtjcmY2NG1vQWdsV0U5Y0dUQlRtRWJnV1J4OHNqMjNHMFdrMnBJbi16LTNib29vSWNxbEw3aVZsWUUzdlFNQkJYM1M5RWdoNHV6Q1V1eVRjVzgxS0c0MTNSMWkxR2VXWElXanFFQ2ZfWXNFOGJmb0RXbVdsMEhpVmhIQkhRZ2c?oc=5",
-            "source": "La finance pour tous",
-            "date": "19/08 à 07:00",
-            "date_iso": "2026-08-19T07:00:00",
-            "summary": "D’où viendra la prochaine crise ? [Épisode 4] L’intelligence artificielle et les nouvelles technologies&nbsp;&nbsp;La finance pour tous"
+            "title": "Horizon Technology Finance Corporation : Oppenheimer maintient sa recommandation neutre",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaW9PRjZGVk1COVFBV2NNajByd3FKMjRtd2lxcnZDTlBKa3NUUkN3c29ydG5SVC1pNXJLWS1QQUtsa0V2RmxYWnlvdzFwTFg0Z1FiRWZVOWJzMnVHU19Bb3BKaFV3aXB3YkluUU9ZRko4SVplcE5YdFdUdkFlVTZ2RkVZcmlCUFE3cndTNURIclY5M0tfWlJsWkFVTzVyNlRGX1pCbnpBSk9SMUpaaTZpWEc2WEFZaE91eEZpT3VpMm1GdS1OVHNaZWhqbG1rUTR1S19ITFNvWEMtRzVyU0Zr?oc=5",
+            "source": "Zonebourse",
+            "date": "23/11 à 08:00",
+            "date_iso": "2026-11-23T08:00:00",
+            "summary": "Horizon Technology Finance Corporation : Oppenheimer maintient sa recommandation neutre&nbsp;&nbsp;Zonebourse"
+        },
+        {
+            "title": "La technologie, un challenge de taille pour les assureurs vie",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQanNueGFCUWo5UERIYUhNV0lQWHpSYjhlQ1B1WkxNZnBPMVMzS0lmYXBHUGRMYjZlMnlRcWVQNU1URmNhcmo5Smg4bjFsSHY2aTBrSEF2cHlZS0FXRk9VeUZBUnBDYUtIaWtXUDJMZk8zS1kzZktuSHBacjhUczFXQWhodFpWdnI3RDNNSW1HclRrdENmTDlrUXhCV1pYSmJwSnlZRU5HdE5KOG1EX28tQ09iSkY0Nk82LTJBbUYwZmdYUENTUXYwUXpiOEkyQQ?oc=5",
+            "source": "Finance et Investissement",
+            "date": "26/11 à 08:00",
+            "date_iso": "2026-11-26T08:00:00",
+            "summary": "La technologie, un challenge de taille pour les assureurs vie&nbsp;&nbsp;Finance et Investissement"
         },
         {
             "title": "Horizon Technology Finance Corporation annonce un dividende mensuel, payable le 17 février 2027",
@@ -112,14 +120,6 @@
             "date": "29/10 à 07:00",
             "date_iso": "2026-10-29T07:00:00",
             "summary": "Horizon Technology Finance Corporation annonce un dividende mensuel, payable le 17 février 2027&nbsp;&nbsp;Zonebourse Suisse"
-        },
-        {
-            "title": "Technologie : une nouvelle ère s'ouvre dans la gestion d’actifs",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSG43TjJlYVRJOTBIamhfYm5TVElqc3NTZVBCZEJCYnRkR1BXOEZpTmR5Tlg5SEhOcDU4TmR4Z3NBdHBsd1JIb1JKS1M0TlNZWVhJUnktR3pWNkx6NTA2dy1CdmE4VlpxR1RkQUpfbnQzY3QzX2dGOGZZWnZNeS1BZkY0cUdfQlpkaEV1TklORW43d2RhTElmaTVfVkREWElLaGlHWWlTYlhZcWJITFhFbTdaMUhsQ1hfVFlV?oc=5",
-            "source": "Option Finance",
-            "date": "02/09 à 07:00",
-            "date_iso": "2026-09-02T07:00:00",
-            "summary": "Technologie : une nouvelle ère s'ouvre dans la gestion d’actifs&nbsp;&nbsp;Option Finance"
         }
     ]
 }
